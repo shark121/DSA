@@ -4,7 +4,7 @@ def max_sub(arr):
     maxi = s = arr[0]
 
     for el in arr:
-        s = max(s, el)
+        s = max(s, s + el)
         maxi = max(s, maxi)
 
     return maxi
